@@ -17,3 +17,6 @@ desktop.ini
 
 # static demo build output — rebuilt with: php build-static.php
 _site/
+
+# client paperwork - pricing must not go in a public repo
+_docs/
